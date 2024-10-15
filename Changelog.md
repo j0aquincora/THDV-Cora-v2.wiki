@@ -23,6 +23,7 @@
 ## Versión 0.1.3
 ### Balizas
 * Fix al lanzamiento de balizas
+* Ajustes para el sistema de muertes
 
 ### Personaje
 * Fix a la rotación del personaje
