@@ -30,3 +30,17 @@
 
 ### Level
 * Se añadio mecanica de muerte
+
+## Versión 0.1.4
+### Sistema
+* Se añadio HUD
+* Se añadio pausa
+* Reload y quit
+
+## Versión 0.1.5
+### Level
+* Se completo el nivel
+
+## Versión 0.1.6
+* Fixes finales
+
