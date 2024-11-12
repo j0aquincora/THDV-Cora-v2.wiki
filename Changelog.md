@@ -39,7 +39,7 @@
 
 ## Versión 0.1.5
 ### Level
-* Se completo el nivel
+* Se implemento el nivel en su totalidad
 
 ## Versión 0.1.6
 * Fixes finales
